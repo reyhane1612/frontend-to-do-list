@@ -1,0 +1,10 @@
+{
+  "name": "starcoach-board",
+  "version": "1.0.0",
+  "description": "A simple static Kanban board (To Do / Doing / Done) built with plain HTML, CSS, and JavaScript.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}

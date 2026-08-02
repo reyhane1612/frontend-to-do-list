@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Starcoach Board</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <input id="card-title" type="text" placeholder="Enter title" />
+      <textarea id="card-desc" placeholder="Enter description"></textarea>
+
+      <div class="section1">
+        <div class="section">
+          <h4>Column</h4>
+          <label><input type="radio" name="target-column" value="todo-column" checked /> To Do</label><br />
+          <label><input type="radio" name="target-column" value="doing-column" /> Doing</label><br />
+          <label><input type="radio" name="target-column" value="done-column" /> Done</label>
+        </div>
+
+        <div class="section">
+          <h4>Subtask</h4>
+          <label><input type="checkbox" /> Hello</label><br />
+          <label><input type="checkbox" /> Placeholder</label>
+        </div>
+
+        <div class="section">
+          <h4>Assignee</h4>
+          <label><input type="radio" name="assignee" value="Taha" /> Taha Hosseinpour</label><br />
+          <label><input type="radio" name="assignee" value="S.h" /> S.h Mostakavi</label><br />
+          <label><input type="radio" name="assignee" value="Milad" /> Milad Mirzoei</label>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button class="clear" id="clear-btn">Clear All</button>
+        <button class="create" id="create-card-btn">Create Card</button>
+      </div>
+    </aside>
+
+    <main class="board">
+      <section class="column" id="todo-column">
+        <h3>TO DO</h3>
+        <div class="card-list">
+          <div class="card">
+            <h4>Make a Kanban App</h4>
+            <p class="date">12th Jan — Assigned to Taha</p>
+            <p class="desc">Please use trello and designs in Dribbble as reference. And carry on...</p>
+            <div class="checkboxes">
+              <label><input type="checkbox" checked /> Create an App</label>
+              <label><input type="checkbox" /> Write a letter</label>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4>Fix his kid through any means</h4>
+            <p class="date">12th Jan — Assigned to Milad</p>
+          </div>
+
+          <div class="card">
+            <h4>Share it with friends</h4>
+            <p class="date">12th Jan — Assigned to S.h</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="column" id="doing-column">
+        <h3>DOING</h3>
+        <div class="card-list">
+          <div class="card">
+            <h4>Make a Kanban App</h4>
+            <p class="date">12th Jan — Assigned to Taha</p>
+            <p class="desc">Please use trello and designs in Dribbble as reference. And carry on...</p>
+            <div class="checkboxes">
+              <label><input type="checkbox" checked /> Create an App</label>
+              <label><input type="checkbox" /> Write a letter</label>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4>Fix his kid through any means</h4>
+            <p class="date">12th Jan — Assigned to Milad</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="column" id="done-column">
+        <h3>DONE</h3>
+        <div class="card-list">
+          <div class="card">
+            <h4>Make a Kanban App</h4>
+            <p class="date">12th Jan — Assigned to Taha</p>
+            <p class="desc">Please use trello and designs in Dribbble as reference. And carry on...</p>
+            <div class="checkboxes">
+              <label><input type="checkbox" checked /> Create an App</label>
+              <label><input type="checkbox" checked /> Write a letter</label>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4>Fix his kid through any means</h4>
+            <p class="date">12th Jan — Assigned to Milad</p>
+          </div>
+
+          <div class="card">
+            <h4>Use Elephants and Snakes</h4>
+            <p class="date">12th Jan — Created by Kumar</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
